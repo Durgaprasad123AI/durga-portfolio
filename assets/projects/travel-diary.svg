@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Travel Diary — map route with location pins">
+  <defs>
+    <linearGradient id="td-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14101f"/>
+      <stop offset="1" stop-color="#0b0a0f"/>
+    </linearGradient>
+    <linearGradient id="td-route" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c5cff"/>
+      <stop offset="0.6" stop-color="#c9b8ff"/>
+      <stop offset="1" stop-color="#e8c98a"/>
+    </linearGradient>
+    <radialGradient id="td-glow" cx="0.28" cy="0.24" r="0.65">
+      <stop offset="0" stop-color="#7c5cff" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#7c5cff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="td-glow2" cx="0.82" cy="0.82" r="0.5">
+      <stop offset="0" stop-color="#e8c98a" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#e8c98a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#td-bg)"/>
+  <rect width="1200" height="675" fill="url(#td-glow)"/>
+  <rect width="1200" height="675" fill="url(#td-glow2)"/>
+
+  <!-- faint grid -->
+  <g stroke="#ffffff" stroke-opacity="0.045" stroke-width="1">
+    <path d="M0 135h1200M0 270h1200M0 405h1200M0 540h1200"/>
+    <path d="M150 0v675M300 0v675M450 0v675M600 0v675M750 0v675M900 0v675M1050 0v675"/>
+  </g>
+
+  <!-- horizon arcs -->
+  <g fill="none" stroke="#c9b8ff" stroke-opacity="0.16" stroke-width="1.5">
+    <circle cx="960" cy="205" r="120"/>
+    <circle cx="960" cy="205" r="86"/>
+    <circle cx="960" cy="205" r="150"/>
+  </g>
+
+  <!-- flight route -->
+  <path d="M96 540C250 520 250 372 420 356S640 430 742 300 900 168 1096 148"
+        fill="none" stroke="url(#td-route)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M96 540C250 520 250 372 420 356S640 430 742 300 900 168 1096 148"
+        fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="3"
+        stroke-dasharray="2 14" stroke-linecap="round"/>
+
+  <!-- start pin -->
+  <g>
+    <circle cx="96" cy="540" r="16" fill="none" stroke="#e8c98a" stroke-opacity="0.55" stroke-width="1.5"/>
+    <circle cx="96" cy="540" r="6" fill="#e8c98a"/>
+  </g>
+  <!-- mid pin -->
+  <g>
+    <circle cx="742" cy="300" r="13" fill="none" stroke="#c9b8ff" stroke-opacity="0.5" stroke-width="1.5"/>
+    <circle cx="742" cy="300" r="4.5" fill="#c9b8ff"/>
+  </g>
+  <!-- destination marker -->
+  <g transform="translate(1096 148)">
+    <path d="M0-30c-15 0-27 12-27 27 0 19 27 43 27 43s27-24 27-43c0-15-12-27-27-27Z"
+          fill="#7c5cff" fill-opacity="0.22" stroke="#c9b8ff" stroke-width="2"/>
+    <circle cx="0" cy="-4" r="8" fill="#e8c98a"/>
+  </g>
+
+  <!-- plane glyph -->
+  <g transform="translate(598 306) rotate(-18)" fill="#f4f1fa" fill-opacity="0.92">
+    <path d="M0 0 46-9 30 6 12 8 6 22 0 20 3 7Z"/>
+  </g>
+
+</svg>

@@ -1,0 +1,12 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local tooling
+node_modules/
+.vercel/
+*.log
+
+# Keep your resume and photo tracked — do not ignore assets/

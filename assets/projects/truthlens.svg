@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="TruthLens AI — magnifier scanning text with classified labels">
+  <defs>
+    <linearGradient id="tl-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#12101f"/>
+      <stop offset="1" stop-color="#0b0a0f"/>
+    </linearGradient>
+    <linearGradient id="tl-lens" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c9b8ff" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#7c5cff" stop-opacity="0.9"/>
+    </linearGradient>
+    <radialGradient id="tl-glow" cx="0.55" cy="0.45" r="0.55">
+      <stop offset="0" stop-color="#7c5cff" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#7c5cff" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="tl-clip">
+      <circle cx="640" cy="330" r="150"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#tl-bg)"/>
+  <rect width="1200" height="675" fill="url(#tl-glow)"/>
+
+  <!-- document panel -->
+  <g transform="translate(360 130)">
+    <rect width="500" height="420" rx="18" fill="#191527" stroke="#ffffff" stroke-opacity="0.09"/>
+    <!-- headline -->
+    <rect x="44" y="52" width="300" height="12" rx="6" fill="#f4f1fa" fill-opacity="0.55"/>
+    <rect x="44" y="80" width="180" height="12" rx="6" fill="#f4f1fa" fill-opacity="0.22"/>
+    <!-- body lines -->
+    <g fill="#f4f1fa" fill-opacity="0.16">
+      <rect x="44" y="132" width="412" height="8" rx="4"/>
+      <rect x="44" y="156" width="392" height="8" rx="4"/>
+      <rect x="44" y="180" width="410" height="8" rx="4"/>
+      <rect x="44" y="204" width="260" height="8" rx="4"/>
+      <rect x="44" y="248" width="412" height="8" rx="4"/>
+      <rect x="44" y="272" width="356" height="8" rx="4"/>
+      <rect x="44" y="296" width="300" height="8" rx="4"/>
+      <rect x="44" y="340" width="412" height="8" rx="4"/>
+      <rect x="44" y="364" width="210" height="8" rx="4"/>
+    </g>
+  </g>
+
+  <!-- highlighted claim inside the lens -->
+  <g clip-path="url(#tl-clip)">
+    <rect x="480" y="238" width="320" height="18" rx="9" fill="#e8c98a" fill-opacity="0.28"/>
+    <rect x="480" y="284" width="270" height="18" rx="9" fill="#7c5cff" fill-opacity="0.35"/>
+  </g>
+
+  <!-- lens -->
+  <circle cx="640" cy="330" r="150" fill="#7c5cff" fill-opacity="0.06"/>
+  <circle cx="640" cy="330" r="150" fill="none" stroke="url(#tl-lens)" stroke-width="2.5"/>
+  <circle cx="640" cy="330" r="176" fill="none" stroke="#c9b8ff" stroke-opacity="0.14" stroke-width="1"/>
+  <!-- handle -->
+  <path d="M751 441 845 535" stroke="#c9b8ff" stroke-width="18" stroke-linecap="round" stroke-opacity="0.85"/>
+  <path d="M751 441 845 535" stroke="#f4f1fa" stroke-width="5" stroke-linecap="round" stroke-opacity="0.25"/>
+
+  <!-- scan crosshair -->
+  <g stroke="#e8c98a" stroke-opacity="0.5" stroke-width="1.5">
+    <path d="M640 300v-16M640 376v-16M610 330h-16M686 330h-16"/>
+  </g>
+
+  <!-- classification nodes -->
+  <g font-family="monospace" font-size="17" letter-spacing="1.5">
+    <g transform="translate(120 180)">
+      <rect width="150" height="46" rx="23" fill="#14111d" stroke="#7c5cff" stroke-opacity="0.55"/>
+      <circle cx="26" cy="23" r="5" fill="#7c5cff"/>
+      <text x="44" y="29" fill="#c9b8ff">REAL</text>
+    </g>
+    <g transform="translate(96 400)">
+      <rect width="196" height="46" rx="23" fill="#14111d" stroke="#e8c98a" stroke-opacity="0.55"/>
+      <circle cx="26" cy="23" r="5" fill="#e8c98a"/>
+      <text x="44" y="29" fill="#f2ddb8">MISLEADING</text>
+    </g>
+    <g transform="translate(918 430)">
+      <rect width="186" height="46" rx="23" fill="#14111d" stroke="#c9b8ff" stroke-opacity="0.4"/>
+      <circle cx="26" cy="23" r="5" fill="#c9b8ff"/>
+      <text x="44" y="29" fill="#f4f1fa" fill-opacity="0.8">PARTIAL</text>
+    </g>
+  </g>
+
+  <!-- connector hairlines -->
+  <g stroke="#c9b8ff" stroke-opacity="0.22" stroke-width="1.2" fill="none">
+    <path d="M270 203 440 300M292 423 490 372M918 453 790 400"/>
+  </g>
+
+</svg>

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Electronics Cart System — circuit board with product card and cart">
+  <defs>
+    <linearGradient id="ec-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#131020"/>
+      <stop offset="1" stop-color="#0b0a0f"/>
+    </linearGradient>
+    <linearGradient id="ec-chip" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#241d3b"/>
+      <stop offset="1" stop-color="#171327"/>
+    </linearGradient>
+    <radialGradient id="ec-glow" cx="0.72" cy="0.28" r="0.6">
+      <stop offset="0" stop-color="#7c5cff" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#7c5cff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ec-glow2" cx="0.2" cy="0.8" r="0.55">
+      <stop offset="0" stop-color="#e8c98a" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#e8c98a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#ec-bg)"/>
+  <rect width="1200" height="675" fill="url(#ec-glow)"/>
+  <rect width="1200" height="675" fill="url(#ec-glow2)"/>
+
+  <!-- circuit traces -->
+  <g fill="none" stroke="#7c5cff" stroke-opacity="0.28" stroke-width="2" stroke-linecap="round">
+    <path d="M0 120h180l40 40h120M0 545h150l50-50h130"/>
+    <path d="M1200 96h-170l-40 40h-120M1200 566h-160l-50-50h-140"/>
+    <path d="M1200 330h-120"/>
+  </g>
+  <g fill="#c9b8ff" fill-opacity="0.55">
+    <circle cx="340" cy="160" r="6"/><circle cx="330" cy="495" r="6"/>
+    <circle cx="870" cy="136" r="6"/><circle cx="850" cy="516" r="6"/>
+  </g>
+
+  <!-- chip -->
+  <g transform="translate(470 210)">
+    <rect width="280" height="280" rx="26" fill="url(#ec-chip)" stroke="#c9b8ff" stroke-opacity="0.3"/>
+    <rect x="34" y="34" width="212" height="212" rx="16" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+    <!-- pins -->
+    <g stroke="#c9b8ff" stroke-opacity="0.4" stroke-width="3" stroke-linecap="round">
+      <path d="M60 0v-34M100 0v-34M140 0v-34M180 0v-34M220 0v-34"/>
+      <path d="M60 280v34M100 280v34M140 280v34M180 280v34M220 280v34"/>
+      <path d="M0 60h-34M0 100h-34M0 140h-34M0 180h-34M0 220h-34"/>
+      <path d="M280 60h34M280 100h34M280 140h34M280 180h34M280 220h34"/>
+    </g>
+    <!-- cart glyph -->
+    <g transform="translate(84 96)" fill="none" stroke="#e8c98a" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M4 8h26l14 62h74l14-46H38"/>
+      <circle cx="56" cy="94" r="8" fill="#e8c98a" stroke="none"/>
+      <circle cx="102" cy="94" r="8" fill="#e8c98a" stroke="none"/>
+    </g>
+    <rect x="84" y="200" width="112" height="8" rx="4" fill="#f4f1fa" fill-opacity="0.3"/>
+    <rect x="84" y="222" width="72" height="8" rx="4" fill="#f4f1fa" fill-opacity="0.15"/>
+  </g>
+
+  <!-- product tiles -->
+  <g transform="translate(150 250)">
+    <rect width="230" height="150" rx="16" fill="#191527" stroke="#ffffff" stroke-opacity="0.1"/>
+    <rect x="20" y="20" width="190" height="70" rx="10" fill="#7c5cff" fill-opacity="0.14" stroke="#c9b8ff" stroke-opacity="0.2"/>
+    <circle cx="58" cy="55" r="14" fill="none" stroke="#c9b8ff" stroke-opacity="0.6" stroke-width="2"/>
+    <rect x="82" y="46" width="46" height="6" rx="3" fill="#f4f1fa" fill-opacity="0.35"/>
+    <rect x="82" y="60" width="30" height="6" rx="3" fill="#f4f1fa" fill-opacity="0.18"/>
+    <rect x="20" y="108" width="90" height="8" rx="4" fill="#e8c98a" fill-opacity="0.55"/>
+    <rect x="160" y="104" width="50" height="16" rx="8" fill="#7c5cff" fill-opacity="0.5"/>
+  </g>
+
+  <g transform="translate(820 250)">
+    <rect width="230" height="150" rx="16" fill="#191527" stroke="#ffffff" stroke-opacity="0.1"/>
+    <rect x="20" y="20" width="190" height="70" rx="10" fill="#e8c98a" fill-opacity="0.1" stroke="#e8c98a" stroke-opacity="0.2"/>
+    <rect x="52" y="38" width="52" height="34" rx="6" fill="none" stroke="#e8c98a" stroke-opacity="0.6" stroke-width="2"/>
+    <rect x="118" y="46" width="46" height="6" rx="3" fill="#f4f1fa" fill-opacity="0.35"/>
+    <rect x="118" y="60" width="30" height="6" rx="3" fill="#f4f1fa" fill-opacity="0.18"/>
+    <rect x="20" y="108" width="90" height="8" rx="4" fill="#e8c98a" fill-opacity="0.55"/>
+    <rect x="160" y="104" width="50" height="16" rx="8" fill="#7c5cff" fill-opacity="0.5"/>
+  </g>
+
+</svg>

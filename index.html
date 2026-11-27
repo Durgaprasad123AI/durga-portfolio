@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <!-- Marks that JS is available, so reveal animations can safely start hidden -->
+  <script>document.documentElement.classList.add('js');</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Durga Prasad Vasamsetty — Aspiring Full-Stack Developer</title>
+
+  <!-- ============================================================
+       SEO / SOCIAL PREVIEW
+       Change the description + URLs after you deploy on Vercel.
+       ============================================================ -->
+  <meta name="description" content="Portfolio of Durga Prasad Vasamsetty — B.Tech Information Technology student at Aditya University, RHCSA certified, aspiring full-stack developer working with Java, Python and the MERN stack." />
+  <meta name="author" content="Durga Prasad Vasamsetty" />
+  <meta name="theme-color" content="#0B0A0F" />
+  <meta property="og:title" content="Durga Prasad Vasamsetty — Aspiring Full-Stack Developer" />
+  <meta property="og:description" content="B.Tech IT student · RHCSA certified · Java, Python, MERN. Projects, skills and certifications." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/profile.jpg" />
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+
+  <!-- Fonts: editorial serif for display + clean sans for body -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <div class="snow-layer" id="snowLayer" aria-hidden="true"></div>
+  <a class="skip-link" href="#home">Skip to content</a>
+
+  <!-- Decorative background layers (pure CSS, no images) -->
+  <div class="bg-layer" aria-hidden="true">
+    <div class="bg-glow bg-glow--violet"></div>
+    <div class="bg-glow bg-glow--gold"></div>
+    <div class="bg-grid"></div>
+  </div>
+
+  <!-- ============================================================
+       NAVIGATION
+       To add/remove a menu item: edit the <ul class="nav-links"> below
+       and keep the href matching the section id further down.
+       ============================================================ -->
+  <header class="nav" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Durga Prasad Vasamsetty — home">
+        <span class="brand-mark">DP</span>
+        <span class="brand-text">
+          <strong>Durga Prasad</strong>
+          <em>Vasamsetty</em>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="#contact" class="btn btn--ghost nav-cta">Let's Talk <span aria-hidden="true">↗</span></a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============================================================
+         HERO
+         ============================================================ -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal">
+            <span class="dot" aria-hidden="true"></span>
+            B.Tech Information Technology · Aditya University
+          </p>
+
+          <h1 class="hero-title reveal">
+            <span class="hero-title-line">Durga Prasad</span>
+            <span class="hero-title-line hero-title-line--accent">Vasamsetty</span>
+          </h1>
+
+          <p class="hero-role reveal">
+            <span class="role-static">I am an</span>
+            <span class="role-typed" id="roleTyped" aria-live="polite"></span><span class="caret" aria-hidden="true"></span>
+          </p>
+
+          <p class="hero-desc reveal">
+            Aspiring information technology student with a strong foundation in
+            <strong>C, C++, Java, Python and web development</strong>. I build clean,
+            functional software, work comfortably on Linux, and enjoy turning
+            problems into working solutions with data structures and algorithms.
+          </p>
+
+          <div class="hero-actions reveal">
+            <a href="#projects" class="btn btn--primary">Explore My Work <span aria-hidden="true">→</span></a>
+            <a href="#contact" class="btn btn--outline">Contact Me</a>
+            <!-- Resume: replace assets/resume.pdf with your newest PDF, keep the filename -->
+            <a href="assets/resume.pdf" download class="btn btn--text">
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Download Resume
+            </a>
+          </div>
+
+          <div class="hero-meta reveal">
+            <a href="mailto:durgaprasadvasamsetty29@gmail.com" class="hero-meta-item">
+              <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m3.5 7 8.5 6 8.5-6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+              durgaprasadvasamsetty29@gmail.com
+            </a>
+            <span class="hero-meta-divider" aria-hidden="true"></span>
+            <span class="hero-meta-item">
+              <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M12 21s7-5.2 7-11a7 7 0 1 0-14 0c0 5.8 7 11 7 11Z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+              Andhra Pradesh, India
+            </span>
+          </div>
+        </div>
+
+        <!-- Portrait. Replace assets/profile.jpg (square, ~800x800) to change photo. -->
+        <div class="hero-portrait reveal">
+          <div class="portrait-ring" aria-hidden="true"></div>
+          <div class="portrait-orb" aria-hidden="true"></div>
+          <figure class="portrait-frame">
+            <img src="assets/profile.jpg" alt="Portrait of Durga Prasad Vasamsetty" width="620" height="620" />
+          </figure>
+
+          <div class="float-chip float-chip--top">
+            <span class="chip-icon" aria-hidden="true">✓</span>
+            <span><strong>RHCSA</strong><small>Red Hat Certified</small></span>
+          </div>
+
+          <div class="float-chip float-chip--bottom">
+            <span class="chip-icon chip-icon--gold" aria-hidden="true">★</span>
+            <span><strong>700+</strong><small>DSA problems solved</small></span>
+          </div>
+
+          <div class="float-chip float-chip--side">
+            <span class="chip-icon chip-icon--violet" aria-hidden="true">{ }</span>
+            <span><strong>MERN</strong><small>Full-stack projects</small></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tech marquee strip -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Java</span><span>·</span><span>Python</span><span>·</span><span>C</span><span>·</span><span>C++</span><span>·</span>
+          <span>JavaScript</span><span>·</span><span>Node.js</span><span>·</span><span>Express</span><span>·</span><span>MongoDB</span><span>·</span>
+          <span>HTML5</span><span>·</span><span>CSS3</span><span>·</span><span>SQL</span><span>·</span><span>Red Hat Linux</span><span>·</span>
+          <span>Java</span><span>·</span><span>Python</span><span>·</span><span>C</span><span>·</span><span>C++</span><span>·</span>
+          <span>JavaScript</span><span>·</span><span>Node.js</span><span>·</span><span>Express</span><span>·</span><span>MongoDB</span><span>·</span>
+          <span>HTML5</span><span>·</span><span>CSS3</span><span>·</span><span>SQL</span><span>·</span><span>Red Hat Linux</span><span>·</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         ABOUT
+         ============================================================ -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow reveal"><span class="dot" aria-hidden="true"></span> About me</p>
+          <h2 class="section-title reveal">Curious by nature,<br /><em>methodical</em> by practice.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p class="lead">
+              I'm a final-year <strong>B.Tech Information Technology</strong> student at
+              Aditya University, currently holding a <strong>8.35 CGPA</strong> and a
+              97.4% in intermediate. My interest in technology started with a simple
+              question — <em>how do these systems actually work?</em> — and it turned into
+              a habit of building things to find out.
+            </p>
+            <p>
+              Since then I've worked across the stack: writing C and C++ for fundamentals,
+              Java and Python for data structures and problem solving, and HTML, CSS,
+              JavaScript, Node.js and Express to ship two web applications end to end —
+              an electronics e-commerce product listing &amp; cart system and a skill-swap
+              platform with authentication and data persistence in MongoDB.
+            </p>
+            <p>
+              Alongside development, I've gone deep into Linux administration through the
+              <strong>Red Hat Certified System Administrator (RHCSA)</strong> track, which
+              sharpened how I think about users, permissions, services and reliability.
+              I care about code that is readable, systems that are stable, and work that
+              is finished rather than merely started.
+            </p>
+
+            <ul class="about-points">
+              <li>
+                <span class="point-index">01</span>
+                <div>
+                  <h3>What I'm building toward</h3>
+                  <p>A full-stack engineering role where I can own features end to end — from database schema to interface details — and keep learning cloud and DevOps along the way.</p>
+                </div>
+              </li>
+              <li>
+                <span class="point-index">02</span>
+                <div>
+                  <h3>How I work</h3>
+                  <p>Break the problem down, write the smallest correct version, then refine. I test as I go, document decisions, and ask questions early instead of guessing late.</p>
+                </div>
+              </li>
+              <li>
+                <span class="point-index">03</span>
+                <div>
+                  <h3>Beyond the classroom</h3>
+                  <p>450+ problems on CodeChef and 250 on LeetCode, plus HackerRank badges in C and problem solving — deliberate daily practice in algorithms and logic.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <aside class="about-card reveal">
+            <div class="about-card-head">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Open to internships &amp; placements</span>
+            </div>
+
+            <dl class="fact-list">
+              <div class="fact"><dt>Degree</dt><dd>B.Tech — Information Technology</dd></div>
+              <div class="fact"><dt>University</dt><dd>Aditya University</dd></div>
+              <div class="fact"><dt>Duration</dt><dd>2024 — 2026</dd></div>
+              <div class="fact"><dt>CGPA</dt><dd>8  .35</dd></div>
+              <div class="fact"><dt>Intermediate</dt><dd>97.4% · BIEAP</dd></div>
+              <div class="fact"><dt>Core stack</dt><dd>Java · Python · MERN · SQL</dd></div>
+            </dl>
+
+            <a href="#contact" class="about-card-cta">
+              Let's build something
+              <span aria-hidden="true">↗</span>
+            </a>
+          </aside>
+        </div>
+
+        <!-- Stats strip -->
+        <div class="stats reveal">
+          <div class="stat">
+            <strong data-count="800" data-suffix="+">0</strong>
+            <span>Coding problems solved</span>
+          </div>
+          <div class="stat">
+            <strong data-count="3">0</strong>
+            <span>Full-stack applications shipped</span>
+          </div>
+          <div class="stat">
+            <strong data-count="3">0</strong>
+            <span>Industry certifications</span>
+          </div>
+          <div class="stat">
+            <strong data-count="97.4" data-decimals="1" data-suffix="%">0</strong>
+            <span>Intermediate score</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SERVICES / CAPABILITIES
+         Edit any .service-card block to change title, icon, copy.
+         ============================================================ -->
+    <section class="section section--tinted" id="services">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <p class="eyebrow reveal"><span class="dot" aria-hidden="true"></span> Services</p>
+            <h2 class="section-title reveal">Areas I work in —<br /><em>and keep sharpening.</em></h2>
+          </div>
+          <p class="section-note reveal">
+            These are student capabilities built through coursework, personal projects and
+            certification study — not commercial engagements. I'm ready to apply them in a
+            professional team.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 8h18M8 21h8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Frontend Development</h3>
+            <p>Responsive, accessible interfaces built with semantic HTML, modern CSS and vanilla JavaScript — clean layouts that hold up on every screen size.</p>
+            <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 7.5 12 3l8 4.5v9L12 21l-8-4.5v-9Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M4 7.5 12 12l8-4.5M12 12v9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Full-Stack Web Development</h3>
+            <p>End-to-end application builds — routing, authentication, REST endpoints and database models — using the MERN toolchain.</p>
+            <ul class="tags"><li>MongoDB</li><li>Express</li><li>Node.js</li></ul>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="8" ry="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M4 5.5v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6M4 11.5v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+            </div>
+            <h3>Backend &amp; Data</h3>
+            <p>Server-side logic, CRUD APIs and relational modelling — writing queries and schemas that keep data consistent under real use.</p>
+            <ul class="tags"><li>Node.js</li><li>REST APIs</li><li>SQL</li></ul>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="m9 8-4 4 4 4M15 8l4 4-4 4M13 5l-2 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Programming &amp; Problem Solving</h3>
+            <p>Data structures and algorithms in Java, Python, C and C++ — practised daily across 700+ competitive programming problems.</p>
+            <ul class="tags"><li>Java</li><li>Python</li><li>C / C++</li><li>DSA</li></ul>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m7 9 2.5 2.5L7 14M12.5 14H17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Linux System Administration</h3>
+            <p>User and permission management, package handling, services, networking basics and shell workflows — validated by RHCSA certification.</p>
+            <ul class="tags"><li>RHEL</li><li>Bash</li><li>Systemd</li></ul>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M7 18a4 4 0 0 1-.6-7.95A5.5 5.5 0 0 1 17.4 9.2 3.9 3.9 0 0 1 17.5 18H7Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 14v4m0-4 2 2m-2-2-2 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Cloud &amp; DevOps Foundations</h3>
+            <p>Learning the deployment side of engineering: Linux servers, Git workflows, environments and the fundamentals of AWS and CI/CD.</p>
+            <ul class="tags"><li>AWS (basics)</li><li>Git</li><li>Deployment</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         EXPERIENCE / LEARNING JOURNEY
+         Each entry is one .timeline-item — copy one to add another.
+         ============================================================ -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow reveal"><span class="dot" aria-hidden="true"></span> Experience &amp; journey</p>
+          <h2 class="section-title reveal">The path so far —<br /><em>academics, certification, craft.</em></h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-rail" aria-hidden="true"></div>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-period">2026</span>
+                <span class="pill">Certification</span>
+              </div>
+              <h3>Red Hat Certified System Administrator <span class="muted">(RHCSA)</span></h3>
+              <p class="timeline-org">Red Hat · Credential</p>
+              <p>
+                Hands-on Linux administration certification covering local and network file
+                systems, users and group permissions, SELinux basics, package management with
+                dnf, service and boot process control, and essential shell scripting.
+              </p>
+              <ul class="tags"><li>RHEL</li><li>Bash</li><li>Systemd</li><li>Permissions</li></ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-period">2026</span>
+                <span class="pill">Certification</span>
+              </div>
+              <h3>Oracle Certified Foundations Associate</h3>
+              <p class="timeline-org">Oracle · Database</p>
+              <p>
+                Foundational database certification: relational concepts, SQL querying,
+                tables and constraints, transactions and the Oracle database architecture.
+              </p>
+              <ul class="tags"><li>SQL</li><li>Relational design</li><li>Oracle DB</li></ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-period">2025</span>
+                <span class="pill">Certification</span>
+              </div>
+              <h3>Microsoft Power BI</h3>
+              <p class="timeline-org">Microsoft · Data visualisation</p>
+              <p>
+                Building interactive reports and dashboards — data import and shaping,
+                relationships, DAX fundamentals and visual storytelling for decision making.
+              </p>
+              <ul class="tags"><li>Power BI</li><li>DAX</li><li>Dashboards</li></ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-period">2024 — 2026</span>
+                <span class="pill pill--violet">Education</span>
+              </div>
+              <h3>B.Tech — Information Technology</h3>
+              <p class="timeline-org">Aditya University · 8.35 CGPA</p>
+              <p>
+                Core coursework in data structures, object-oriented programming with Java,
+                database management systems, operating systems, computer networks and web
+                technologies — applied through two full-stack academic projects.
+              </p>
+              <ul class="tags"><li>Java</li><li>DBMS</li><li>Operating Systems</li><li>Web Tech</li></ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-period">2022 — 2024</span>
+                <span class="pill pill--violet">Education</span>
+              </div>
+              <h3>Intermediate — BIEAP</h3>
+              <p class="timeline-org">Aditya Junior College · 97.4%</p>
+              <p>
+                Completed higher secondary education with a 97.4% aggregate, building the
+                mathematical and analytical base that later shaped my interest in algorithms.
+              </p>
+              <ul class="tags"><li>Mathematics</li><li>Analytical reasoning</li></ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-period">Ongoing</span>
+                <span class="pill pill--gold">Practice</span>
+              </div>
+              <h3>Competitive Programming &amp; Problem Solving</h3>
+              <p class="timeline-org">CodeChef · LeetCode · HackerRank</p>
+              <p>
+                450+ problems solved on CodeChef and 250 on LeetCode. HackerRank badges:
+                <strong>2★ Problem Solving</strong> and <strong>3★ in C</strong> — a consistent
+                weekly habit rather than a one-time sprint.
+              </p>
+              <ul class="tags"><li>CodeChef</li><li>LeetCode</li><li>HackerRank</li></ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PROJECTS
+         Cards are generated from the PROJECTS array in js/projects.js.
+         To add a project: add one object to that array — no HTML/CSS edits.
+         ============================================================ -->
+    <section class="section section--tinted" id="projects">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <p class="eyebrow reveal"><span class="dot" aria-hidden="true"></span> Selected work</p>
+            <h2 class="section-title reveal">Projects I built<br /><em>from the ground up.</em></h2>
+          </div>
+          <p class="section-note reveal">
+            <span data-project-count>3</span> repositories covering full-stack MERN, applied machine
+            learning and REST APIs — each built end to end and open for review on GitHub.
+          </p>
+        </div>
+
+        <div class="pc-grid" id="projectsGrid">
+          <noscript>
+            <p class="pc-empty">
+              Enable JavaScript to view the project cards, or browse my
+              <a href="https://github.com/Durgaprasad123AI" target="_blank" rel="noopener noreferrer">GitHub profile</a>.
+            </p>
+          </noscript>
+        </div>
+
+        <p class="projects-note reveal">
+          More work is on the way — new repositories appear here as soon as they are published.
+          <a href="https://github.com/Durgaprasad123AI" target="_blank" rel="noopener noreferrer">See all on GitHub ↗</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SKILLS + CERTIFICATIONS
+         ============================================================ -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <p class="eyebrow reveal"><span class="dot" aria-hidden="true"></span> Skills &amp; credentials</p>
+            <h2 class="section-title reveal">The toolkit<br /><em>behind the work.</em></h2>
+          </div>
+          <p class="section-note reveal">
+            Grouped by layer rather than ranked by percentage — skills I use in projects,
+            coursework and certification labs.
+          </p>
+        </div>
+
+        <div class="skills-layout">
+          <div class="skills-grid">
+            <div class="skill-group reveal">
+              <h3>Programming Languages</h3>
+              <ul class="skill-chips"><li>C</li><li>C++</li><li>Java</li><li>Python</li></ul>
+            </div>
+            <div class="skill-group reveal">
+              <h3>Frontend</h3>
+              <ul class="skill-chips"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Responsive design</li></ul>
+            </div>
+            <div class="skill-group reveal">
+              <h3>Backend</h3>
+              <ul class="skill-chips"><li>Node.js</li><li>Express.js</li><li>REST APIs</li><li>Authentication</li></ul>
+            </div>
+            <div class="skill-group reveal">
+              <h3>Databases</h3>
+              <ul class="skill-chips"><li>MongoDB</li><li>SQL</li><li>Oracle DB</li></ul>
+            </div>
+            <div class="skill-group reveal">
+              <h3>Cloud &amp; DevOps</h3>
+              <ul class="skill-chips"><li>Git</li><li>GitHub</li><li>AWS (basics)</li><li>Deployment</li></ul>
+            </div>
+            <div class="skill-group reveal">
+              <h3>Systems &amp; Tools</h3>
+              <ul class="skill-chips"><li>Red Hat Linux</li><li>Bash</li><li>Power BI</li><li>VS Code</li></ul>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="subhead reveal">Certifications</h3>
+        <div class="certs">
+          <article class="cert-card reveal cert-card--clickable" data-certificate="assets/certificates/rhcsa.pdf" tabindex="0" role="link" aria-label="Open Red Hat Certified System Administrator certificate">
+            <span class="cert-badge" aria-hidden="true">RH</span>
+            <div>
+              <h4>Red Hat Certified System Administrator</h4>
+              <p>Red Hat · 2026 · Credential ID on request</p>
+            </div>
+            <span class="cert-tag">RHCSA</span>
+          </article>
+          <article class="cert-card reveal cert-card--clickable" data-certificate="assets/certificates/oracle.pdf" tabindex="0" role="link" aria-label="Open Oracle Certified Foundations Associate certificate">
+            <span class="cert-badge cert-badge--gold" aria-hidden="true">OR</span>
+            <div>
+              <h4>Oracle Certified Foundations Associate — Database</h4>
+              <p>Oracle · 2026</p>
+            </div>
+            <span class="cert-tag">Database</span>
+          </article>
+          <article class="cert-card reveal cert-card--clickable" data-certificate="assets/certificates/powerbi.pdf" tabindex="0" role="link" aria-label="Open Power BI certificate">
+            <span class="cert-badge cert-badge--violet" aria-hidden="true">BI</span>
+            <div>
+              <h4>Power BI</h4>
+              <p>Microsoft · 2025</p>
+            </div>
+            <span class="cert-tag">Analytics</span>
+          </article>
+        </div>
+
+        <h3 class="subhead reveal">Achievements</h3>
+        <div class="achievements">
+          <div class="achievement reveal achievement--clickable" data-profile="codechef" tabindex="0" role="link">
+            <strong>450+</strong>
+            <span>Problems solved on CodeChef</span>
+          </div>
+          <div class="achievement reveal achievement--clickable" data-profile="leetcode" tabindex="0" role="link">
+            <strong>250</strong>
+            <span>Problems solved on LeetCode</span>
+          </div>
+          <div class="achievement reveal achievement--clickable" data-profile="hackerrank-problem-solving" tabindex="0" role="link">
+            <strong>4★</strong>
+            <span>HackerRank</span>
+          </div>
+          <div class="achievement reveal achievement--clickable" data-profile="hackerrank-c" tabindex="0" role="link">
+            <strong>50</strong>
+            <span>problems solved on GeeksforGeeks </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTACT
+         EmailJS keys live in js/script.js (CONFIG.emailjs) — never in HTML.
+         ============================================================ -->
+    <section class="section section--contact" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-copy">
+            <p class="eyebrow reveal"><span class="dot" aria-hidden="true"></span> Contact</p>
+            <h2 class="section-title reveal">Have an opportunity?<br /><em>Let's connect.</em></h2>
+            <p class="contact-lead reveal">
+              I'm looking for internships, placements and entry-level full-stack or
+              software engineering roles. Whether it's a project, a role, or just a
+              conversation about code — my inbox is open and I reply quickly.
+            </p>
+
+            <ul class="contact-list reveal">
+              <li>
+                <span class="contact-label">Email</span>
+                <a href="mailto:durgaprasadvasamsetty29@gmail.com">durgaprasadvasamsetty29@gmail.com</a>
+              </li>
+              <li>
+                <span class="contact-label">Phone</span>
+                <a href="tel:+919346160577">+91 93461 60577</a>
+              </li>
+              <li>
+                <span class="contact-label">Location</span>
+                <span>Andhra Pradesh, India</span>
+              </li>
+              <li>
+                <span class="contact-label">University</span>
+                <span>Aditya University · B.Tech IT, 2024–2026</span>
+              </li>
+            </ul>
+
+            <!-- Social links: filled in from CONFIG.socials in js/script.js -->
+            <div class="socials reveal" id="socials">
+              <a href="#" class="social" data-social="github" hidden aria-label="GitHub profile">
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" fill="currentColor"/></svg>
+              </a>
+              <a href="#" class="social" data-social="linkedin" hidden aria-label="LinkedIn profile">
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4v11.5H3V9.5Zm6.5 0h3.8v1.6h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.5 4.78 5.75V21h-4v-5.35c0-1.28-.02-2.92-1.8-2.92-1.8 0-2.08 1.38-2.08 2.82V21h-4V9.5Z" fill="currentColor"/></svg>
+              </a>
+              <a href="mailto:durgaprasadvasamsetty29@gmail.com" class="social" aria-label="Send an email">
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m3.5 7 8.5 6 8.5-6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap reveal">
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="field-row">
+                <div class="field">
+                  <label for="name">Your name</label>
+                  <input type="text" id="name" name="name" placeholder="Aditi Sharma" autocomplete="name" required />
+                  <p class="field-error" data-error-for="name"></p>
+                </div>
+                <div class="field">
+                  <label for="email">Email address</label>
+                  <input type="email" id="email" name="email" placeholder="you@company.com" autocomplete="email" required />
+                  <p class="field-error" data-error-for="email"></p>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="Internship opportunity / project enquiry" required />
+                <p class="field-error" data-error-for="subject"></p>
+              </div>
+
+              <div class="field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Tell me a little about the role or idea…" required></textarea>
+                <p class="field-error" data-error-for="message"></p>
+              </div>
+
+              <!-- Simple honeypot (hidden from humans, catches bots) -->
+              <input type="text" name="company_website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn--primary btn--block" id="submitBtn">
+                  <span class="btn-label">Send Message</span>
+                  <span class="btn-spinner" aria-hidden="true"></span>
+                </button>
+                <p class="form-hint">
+                  Prefer email? Write to
+                  <a href="mailto:durgaprasadvasamsetty29@gmail.com">durgaprasadvasamsetty29@gmail.com</a>
+                </p>
+              </div>
+
+              <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand brand--footer">
+          <span class="brand-mark">DP</span>
+          <span class="brand-text"><strong>Durga Prasad</strong><em>Vasamsetty</em></span>
+        </a>
+        <p>Aspiring full-stack developer. Building clean interfaces, reliable backends and a habit of solving problems daily.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer">
+        <h4>Navigate</h4>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-contact">
+        <h4>Get in touch</h4>
+        <a href="mailto:durgaprasadvasamsetty29@gmail.com">durgaprasadvasamsetty29@gmail.com</a>
+        <a href="tel:+919346160577">+91 93461 60577</a>
+        <a href="assets/resume.pdf" download>Download resume</a>
+        <span>Andhra Pradesh, India</span>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> Durga Prasad Vasamsetty. All rights reserved.</p>
+      <p>Designed &amp; built with HTML, CSS and vanilla JavaScript.</p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top" type="button">
+    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 19V5m0 0-6 6m6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <!-- EmailJS (optional but recommended). Configuration lives in js/script.js -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
+  <script src="js/projects.js" defer></script>
+  <script src="js/script.js" defer></script>
+</body>
+</html>
